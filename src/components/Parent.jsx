@@ -9,7 +9,7 @@ const Parent = () =>{
             <h1>Parent Component</h1>
             <Child1 setOption = {setOption}/>
             <Child2 setOption = {setOption}/>
-            <p>Seleted Option : <span>{option}</span></p>
+            <p>Selected Option: <span>{option}</span></p>
         </div>
     )
 }
